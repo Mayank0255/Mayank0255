@@ -1,5 +1,7 @@
 ## Hi 👋, I'm Mayank
-I'm Mayank Aggarwal, a Software Developer from <img src="https://user-images.githubusercontent.com/43780137/221352179-29b7efa2-6548-4101-99ec-eb914cbf56e6.png" width="14px"> __Haryana, India__, currently working in __Zomato__.
+I'm **Mayank Aggarwal**, a software engineer and Tech Lead at [CARS24](https://www.cars24.com), previously SDE-3 on Zomato Ads.
+
+### 🌐 [mayankaggarwal.com](https://mayankaggarwal.com)
 
 [![Twitter Badge](https://img.shields.io/badge/-@Mayank0255-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white)](https://twitter.com/Mayank0255)
 [![Discord Badge](https://img.shields.io/badge/mayank0255-7289DA?style=flat&labelColor=7289DA&logo=discord&logoColor=white)](https://discords.com/bio/p/mayank0255)
@@ -11,11 +13,11 @@ I'm Mayank Aggarwal, a Software Developer from <img src="https://user-images.git
 <img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
 
 ## 🧐 About
-- 🔭 I’m currently working in Zomato. __[@mayank-zoman](https://github.com/mayank-zoman)__ is my github work account
+- 🔭 I lead engineering at CARS24 for the path from a seller's first enquiry to a completed car inspection. [More about me](https://mayankaggarwal.com/about)
 - 🌱 I’m planning to learn about Distributed Systems and AWS
-- 📝 I write articles on my [blog](https://medium.com/@mayank0255).
+- 📝 I write articles on [my site](https://mayankaggarwal.com/activities) and on [Medium](https://medium.com/@mayank0255).
 - 💬 Ping me about Node.js, Golang, React.js, and Python.
-- 📙 Check out my [resume](https://drive.google.com/file/d/166e2xFXKtiIDEjSq9gUgKUxuM4XDHEMN/view?usp=sharing).
+- 📙 Check out my [CV](https://mayankaggarwal.com/cv).
 - 📫 Reach out to me on [Linkedin](https://www.linkedin.com/in/mayank-aggarwal-14301b168/) or Discord (Mayank#9665)
 
 ## 🛠️ Tools & Technologies
